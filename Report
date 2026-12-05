@@ -1,0 +1,12 @@
+The 3 business questions I have for the finance dataset I used are, Which industries make the bank money, and which lose it?
+What impact does having a high loan amount have on loan status, Does the interest rate affect the credit score of the business and the profit?
+
+For the first question: Which industries make the bank money, and which lose it?
+I found that Retail makes the most profit while construction makes the least amount of profit. 
+
+For the second question: What impact does having a high loan amount have on loan status? 
+I found as Loan Amounts increased the percentage of loans in current status increased but the percentage of loans in the paid off status decreased. 
+
+For the third question: Does the interest rate affect the credit score of the business and the profit?
+I found in the first chart that the higher the credit score, the lower the interest rate and visa versa. The lower the credit score, the higher the interest rate
+In the second chart I found as interest rate increases, there is less substantial profit. 
